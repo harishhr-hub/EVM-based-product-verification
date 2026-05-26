@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# python
+.venv/
+__pycache__/
+
+# env files
+.env
+
+# build files
+dist/
+build/
+
+# vscode
+.vscode/
+
+# logs
+*.log
